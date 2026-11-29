@@ -432,7 +432,7 @@ export const friendsData: FriendItem[] = [
 		imgurl: "https://8526.nl/avatar.png",
 		desc: "柠凉的个人简介与记录生活",
 		siteurl: "https://8526.nl",
-		tags: ["等待添加"],
+		tags: ["推荐链接"],
 	},
 ];
 
