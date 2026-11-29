@@ -23,7 +23,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "Telegram",
 			icon: "line-md:telegram",
-			url: "https://github.com/ayyyyano",
+			url: "https://t.me/ayyyyano",
 		},
 		{
 			name: "Email",

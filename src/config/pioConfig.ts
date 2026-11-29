@@ -16,13 +16,13 @@ export const pioConfig: PioConfig = {
 	hiddenOnMobile: true, // 默认在移动设备上隐藏
 	hideAboutMenu: true, // 隐藏内置 About 菜单按钮
 	dialog: {
-		welcome: "出会ってくれた人に希望を届けられたら、最高じゃない？", // 欢迎词
+		welcome: "全!身!全!靈!", // 欢迎词
 		touch: [
-			"そんなんでアイドルになれると思ってんの！？",
+			"MORE!MORE!JUMP!",
 		], // 触摸提示
 		home: "点击这里返回首页。", // 首页提示
 		skin: ["不同形态的摸摸一爱莉？", "你确定要这样做吗？"], // 换装提示
 		close: "下次再见啦！", // 关闭提示
-		link: "https://space.bilibili.com/501335897", // 关于链接
+		link: "https://github.com/ayyyyano", // 关于链接
 	},
 };
