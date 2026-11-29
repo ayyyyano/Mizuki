@@ -15,6 +15,6 @@
 ```
 title: "Nekro’s SEKAI",  
 imgurl: "https://avatars.githubusercontent.com/u/90670998?v=4",  
-desc: "どんな結末がお望みだい？",  
+desc: "Where there is a will, there is a way.",  
 siteurl: "https://www.nekro.top/"  
 ```
