@@ -426,6 +426,14 @@ export const friendsData: FriendItem[] = [
 		siteurl: "https://lanerc.me",
 		tags: ["推荐链接"],
 	},
+	{
+		id: 51,
+		title: "柠凉的小站",
+		imgurl: "https://8526.nl/avatar.png",
+		desc: "柠凉的个人简介与记录生活",
+		siteurl: "https://8526.nl",
+		tags: ["等待添加"],
+	},
 ];
 
 // 获取所有友情链接数据
