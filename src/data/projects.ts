@@ -51,7 +51,8 @@ export const projectsData: Project[] = [
 	{
 		id: "littleapple-start",
 		title: "LittleApple-Start",
-		description: "A local-first browser start page centered on personal background, color, and visual composition.",
+		description:
+			"A local-first browser start page centered on personal background, color, and visual composition.",
 		image: "/assets/projects/littleapple-start.png",
 		category: "web",
 		techStack: ["Next.js", "React", "TypeScript"],
@@ -78,7 +79,8 @@ export const projectsData: Project[] = [
 	{
 		id: "bbtl",
 		title: "Bilibili-Timeline-Thumb",
-		description: "Provide a thumb service for updates from creators you follow on your Bilibili timeline.",
+		description:
+			"Provide a thumb service for updates from creators you follow on your Bilibili timeline.",
 		image: "",
 		category: "other",
 		techStack: ["Python"],
@@ -92,7 +94,8 @@ export const projectsData: Project[] = [
 	{
 		id: "mytig",
 		title: "MYTIG",
-		description: "A CLI tool that converts arbitrary app logos into Android 12+ monochrome themed icons.",
+		description:
+			"A CLI tool that converts arbitrary app logos into Android 12+ monochrome themed icons.",
 		image: "",
 		category: "other",
 		techStack: ["Python"],

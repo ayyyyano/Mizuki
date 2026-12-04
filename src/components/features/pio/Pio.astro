@@ -22,10 +22,7 @@ if (config.tips && typeof config.tips === "object") {
 	if (config.tips.messages) tipsData.messages = config.tips.messages;
 	if (config.tips.duration) tipsData.duration = config.tips.duration;
 	if (config.tips.interval) tipsData.interval = config.tips.interval;
-} else if (
-	!tipsDisabled &&
-	(config.dialog?.welcome || config.dialog?.touch)
-) {
+} else if (!tipsDisabled && (config.dialog?.welcome || config.dialog?.touch)) {
 	const welcome = config.dialog.welcome;
 	const touch = config.dialog.touch;
 	if (welcome)

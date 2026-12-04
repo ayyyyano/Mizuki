@@ -17,9 +17,7 @@ export const pioConfig: PioConfig = {
 	hideAboutMenu: true, // 隐藏内置 About 菜单按钮
 	dialog: {
 		welcome: "全!身!全!靈!", // 欢迎词
-		touch: [
-			"MORE!MORE!JUMP!",
-		], // 触摸提示
+		touch: ["MORE!MORE!JUMP!"], // 触摸提示
 		home: "点击这里返回首页。", // 首页提示
 		skin: ["不同形态的摸摸一爱莉？", "你确定要这样做吗？"], // 换装提示
 		close: "下次再见啦！", // 关闭提示
